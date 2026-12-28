@@ -1,0 +1,8 @@
+{
+  "owner": {
+    "username": "VENM-CYBER"
+  },
+  "records": {
+    "CNAME": "YOUR-CLOUDFLARE-PROJECT.pages.dev"
+  }
+}
